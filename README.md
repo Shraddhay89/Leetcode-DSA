@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0217-contains-duplicate) |
+| [0221-maximal-square](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0221-maximal-square) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Two Pointers
 |  |
@@ -40,4 +41,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0221-maximal-square](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0221-maximal-square) |
+## Matrix
+|  |
+| ------- |
+| [0221-maximal-square](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0221-maximal-square) |
 <!---LeetCode Topics End-->
