@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0221-maximal-square) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 ## Ternary Search
 |  |
 | ------- |
