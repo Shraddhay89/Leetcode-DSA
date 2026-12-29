@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0221-maximal-square) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0217-contains-duplicate) |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -61,4 +63,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
