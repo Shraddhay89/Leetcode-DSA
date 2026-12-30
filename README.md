@@ -15,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shraddhay89/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
