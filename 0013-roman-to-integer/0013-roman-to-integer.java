@@ -1,59 +1,32 @@
-
 class Solution {
+    public int value(char ch){
+        if(ch=='I') return 1;
+        if(ch=='V') return 5;
+        if(ch=='X') return 10;
+        if(ch=='L') return 50;
+        if(ch=='C') return 100;
+        if(ch=='D') return 500;
+        if(ch=='M') return 1000;
+
+    return 0;
+    }
     public int romanToInt(String s) {
-
-        int sum = 0;
-
-        for(int i = 0; i < s.length(); i++) {
-
-            int current = 0;
-
-            // Get current Roman value
-            if(s.charAt(i) == 'I')
-                current = 1;
-            else if(s.charAt(i) == 'V')
-                current = 5;
-            else if(s.charAt(i) == 'X')
-                current = 10;
-            else if(s.charAt(i) == 'L')
-                current = 50;
-            else if(s.charAt(i) == 'C')
-                current = 100;
-            else if(s.charAt(i) == 'D')
-                current = 500;
-            else if(s.charAt(i) == 'M')
-                current = 1000;
-
-            // Check next character
-            if(i + 1 < s.length()) {
-
-                int next = 0;
-
-                if(s.charAt(i + 1) == 'I')
-                    next = 1;
-                else if(s.charAt(i + 1) == 'V')
-                    next = 5;
-                else if(s.charAt(i + 1) == 'X')
-                    next = 10;
-                else if(s.charAt(i + 1) == 'L')
-                    next = 50;
-                else if(s.charAt(i + 1) == 'C')
-                    next = 100;
-                else if(s.charAt(i + 1) == 'D')
-                    next = 500;
-                else if(s.charAt(i + 1) == 'M')
-                    next = 1000;
-
-                if(current < next)
-                    sum = sum - current;
-                else
-                    sum = sum + current;
-            }
-            else {
-                sum = sum + current;
+        int sum=0;
+        for(int i=0;i<s.length();i++){
+             int current=value(s.charAt(i));
+            if((i+1)<s.length()){
+                int next=value(s.charAt(i+1));
+                    if(current < next){
+                        sum = sum - current;
+                    }
+                    else{
+                        sum =sum + current;
+                    }
+                }
+            else{
+                sum = sum+current;
             }
         }
-
-        return sum;
+        return sum;         
     }
 }
